@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Field Report — Weather Lookup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="sheet">
+
+  <header class="masthead">
+    <h1>Field Report</h1>
+    <p class="sub">A plain reading of the sky, wherever you are.</p>
+  </header>
+
+  <form id="searchForm" class="lookup" autocomplete="off">
+    <label for="location" class="lookup__label">Location</label>
+    <div class="lookup__row">
+      <input type="text" id="location" name="location" placeholder="Try “London” or “Bhubaneswar”" required>
+      <button type="submit" id="searchBtn">Check</button>
+    </div>
+  </form>
+
+  <section id="statusArea" class="status" hidden></section>
+
+  <section id="result" class="result" hidden>
+
+    <div class="result__top">
+      <div class="result__place">
+        <h2 id="placeName">—</h2>
+        <p id="placeMeta">—</p>
+      </div>
+      <img id="condIcon" class="result__icon" alt="" width="56" height="56">
+    </div>
+
+    <div class="result__temp">
+      <span id="tempValue">--</span><span class="result__unit">°C</span>
+    </div>
+    <p id="condText" class="result__cond">—</p>
+
+    <dl class="details">
+      <div class="details__row">
+        <dt>Feels like</dt>
+        <dd id="feelsLike">—</dd>
+      </div>
+      <div class="details__row">
+        <dt>Humidity</dt>
+        <dd id="humidity">—</dd>
+      </div>
+      <div class="details__row">
+        <dt>Wind</dt>
+        <dd id="wind">—</dd>
+      </div>
+      <div class="details__row">
+        <dt>UV index</dt>
+        <dd id="uv">—</dd>
+      </div>
+      <div class="details__row">
+        <dt>Air quality</dt>
+        <dd id="aqi">—</dd>
+      </div>
+      <div class="details__row">
+        <dt>Last updated</dt>
+        <dd id="updated">—</dd>
+      </div>
+    </dl>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
